@@ -1,0 +1,20 @@
+{
+  "name": "git_credentials",
+  "package": "git-credentials",
+  "version": "1.0.0",
+  "title": "مكتبة git_credentials — مكتبة git_credentials للغة APL للغة APL",
+  "description": "مكتبة git_credentials للغة APL. كلمات عربية للغة APL تلف حزمة git_credentials.",
+  "entry": "git_credentials_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "git-credentials"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "git_credentials"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-git_credentials"
+}
